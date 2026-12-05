@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+mlflow
+prefect
+fastapi
+uvicorn
+joblib
+requests
