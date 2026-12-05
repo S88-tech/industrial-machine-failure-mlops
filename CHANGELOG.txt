@@ -1,0 +1,4 @@
+V1: 300 normal-production records.
+V2: retains V1 and adds 140 high-workload records.
+Stress condition has higher workload, temperature, vibration, operating hours and maintenance age.
+20% from each condition is reserved as common held-out evaluation data before model fitting.
